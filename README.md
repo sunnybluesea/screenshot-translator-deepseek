@@ -1,8 +1,10 @@
 # Screenshot Translator / 截图翻译
 
-[English](#english) | [中文](#中文)
+[English](#english-section) | [中文](#chinese-section)
 
 ---
+
+<a id="english-section"></a>
 
 ## English
 
@@ -135,6 +137,8 @@ MIT © 2026 sunnybluesea
 
 ---
 
+<a id="chinese-section"></a>
+
 ## 中文
 
 一款 Windows 桌面截图翻译工具。框选屏幕任意区域 → OCR 提取文字 → AI 即时翻译。静默运行于系统托盘。
@@ -259,10 +263,6 @@ screenshot-translator/
 - 仅支持 Windows（OCR 和截图使用 Win32/WinRT API）
 - 翻译需要 DeepSeek API Key
 - 首次截图可能有短暂延迟（剪贴板预热）
-
-### 彩蛋
-
-在 Ctrl+H 翻译窗口输入 `ZZ`，看看会发生什么。
 
 ### 许可证
 
