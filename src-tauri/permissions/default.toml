@@ -1,0 +1,22 @@
+[[permission]]
+identifier = "allow-all-commands"
+description = "Allow all screenshot translator commands"
+commands.allow = [
+    "translate_screenshot",
+    "translate_selection",
+    "capture_full_screen",
+    "get_history",
+    "get_history_count",
+    "load_settings_cmd",
+    "save_settings_cmd",
+    "get_api_key_cmd",
+    "set_api_key_cmd",
+    "get_captured_screen",
+    "close_popup_window",
+    "open_popup_window",
+]
+
+[[set]]
+identifier = "default"
+description = "Default permissions for screenshot translator"
+permissions = ["allow-all-commands"]
